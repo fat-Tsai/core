@@ -13,6 +13,7 @@ nr build dom
 
 # specify the format to output
 nr build core --formats cjs
+i am wudi cwl
 ```
 */
 
